@@ -4,6 +4,7 @@ import sqlite3
 con = sqlite3.connect('database.db')
 cur = con.cursor()
 
+
 def produce_task():
     task = {
         "id": str(uuid.uuid4()),
@@ -12,9 +13,9 @@ def produce_task():
     }
 
     cur.execute(f"INSERT INTO tasks VALUES('"
-                f"{task.get('id')}','"
-                f"{task.get('task')}','"
-                f"{task.get('status')}',NULL)")
+                f"{task.get('id')}', '"
+                f"{task.get('task')}', '"
+                f"{task.get('status')}', NULL)")
     con.commit()
 
     print(f"Dodano zadanie: {task['id']}")

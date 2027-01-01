@@ -60,9 +60,11 @@ def finish_task(task_id):
     else:
         print("Could not finish:", task_id)
 
+
 def execute_task(task):
     time.sleep(TASK_DURATION)
     finish_task(task["id"])
+
 
 def main():
     print(CONSUMER_ID)
