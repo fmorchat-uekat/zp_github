@@ -28,7 +28,7 @@ def get_task():
             if task["status"] == "pending":
                 task["status"] = "in_progress"
                 task["consumer_id"] = CONSUMER_ID
-                print("Picked up: "+ task["id"])
+                print("Picked up: " + task["id"])
                 with open(QUEUE_FILE, "w") as file:
                     for item in tasks:
                         file.write(
@@ -61,9 +61,11 @@ def finish_task(task_id):
                     json.dumps(task) + "\n"
                 )
 
+
 def execute_task(task):
     time.sleep(TASK_DURATION)
     finish_task(task["id"])
+
 
 def main():
     print(CONSUMER_ID)
