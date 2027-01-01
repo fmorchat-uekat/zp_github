@@ -20,5 +20,6 @@ def produce_task():
 
     print(f"Dodano zadanie: {task['id']}")
 
+
 if __name__ == "__main__":
     produce_task()
