@@ -9,7 +9,8 @@ def get_breweries(city: str):
     brewery_list: list = []
     if city != "None":
         response = (requests.get
-                    ("https://api.openbrewerydb.org/v1/breweries?by_city=%s&per_page=20"  # za długi link aby nie wyrzucało błedów
+                    ("https://api.openbrewerydb.org/v1/"
+                     "breweries?by_city=%s&per_page=20"
                      % city))
     else:
         response = (requests.get
